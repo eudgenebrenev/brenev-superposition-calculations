@@ -1,0 +1,14 @@
+[
+  {
+    "path": "calculations/quantum_frontier.py",
+    "source_filename": "quantum_frontier.py",
+    "sha256": "f490e89862ba35209fe9cbcd6bc2bb3157801eeeda269ab4937be61f10978d25",
+    "bytes": 8271
+  },
+  {
+    "path": "calculations/foundations_v02.py",
+    "source_filename": "foundations_v02.py",
+    "sha256": "8004d63cf5685e430aba346d86e2503adb297ac1b1a0135c37a698ff2d9c13e1",
+    "bytes": 12253
+  }
+]
